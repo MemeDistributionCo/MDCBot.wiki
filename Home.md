@@ -1,5 +1,5 @@
 # Welcome to the MDCBot wiki!
 #### In this wiki:
-- Usage
+- [Usage](https://github.com/MemeDistributionCo/MDCBot/wiki/Usage)
 - Docs
 - Contributing
